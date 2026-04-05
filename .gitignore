@@ -1,0 +1,71 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.swp
+*.bak
+*.log
+*.pot
+*.bat
+*.sh
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment variables
+.env
+*.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# IDE specific
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Build and dist folders
+dist/
+build/
+out/
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# System files
+.DS_Store
+Thumbs.db
+*.sqlite3
+
+*.zip
+*.rar
+*.pdf
+*.jsonl
+*.7z
+*.pt
+*.safetensors
+*.csv
+*.md
+data/
+news/
+models/
+models-checkpoints/
+wandb/
+articles/
+md/
